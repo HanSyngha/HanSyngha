@@ -1,12 +1,12 @@
 ### Hi, I'm Syngha 👋 / 안녕하세요, 한승하입니다 👋
 
-I'm a software engineer based in Seoul, building agentic systems and developer tools.
+I'm a software engineer based in Singapore, building agentic systems and developer tools.
 I enjoy bridging customers, products, and code — turning real-world problems into reliable software.
 
-- 🚀 **Forward Deployed Engineer (Incoming)**
+- 🚀 **Forward Deployed Engineer @ Google Cloud**
 - 🤖 Building **LLM Agents** & **Developer Tools** that actually ship
 - 🧑‍🏫 Instructor for enterprise LLM Agent training programs
-- 🌏 Based in Seoul, Korea — open to global collaboration
+- 🌏 Based in Singapore (originally from Korea) — open to global collaboration
 
 ---
 
@@ -20,11 +20,13 @@ I enjoy bridging customers, products, and code — turning real-world problems i
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 
 **LLM / AI**
+![Google Gemini](https://img.shields.io/badge/-Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-FF6F61?style=flat-square&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 **Backend & Infra**
+![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
